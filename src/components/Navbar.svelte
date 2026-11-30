@@ -14,9 +14,9 @@
     { href: "/schedule", label: "Schedule & Tickets" },
     { href: "/team", label: "Club" },
     { href: "https://somervilleunitedfc.beehiiv.com", label: "Newsletter" },
-    { href: "/shop", label: "Shop" },
     { href: "/about", label: "About" },
     { href: "/contact", label: "Contact" },
+    { href: "https://www.zeffy.com/en-US/ticketing/sufc-black-friday-deals", label: "⚽️ Black Friday Deals!" },
   ];
   
   const teamsSubmenu = [
