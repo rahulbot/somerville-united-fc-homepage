@@ -36,7 +36,7 @@
 {:catch}
 {/await}
 
-<!-- <<Hero {scrollTo} /> -->
+<!-- <Hero {scrollTo} /> -->
 <GivingTuesdayFundraiser />
 
 <Mission />
