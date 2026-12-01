@@ -30,39 +30,45 @@
   const people = [
     {
       name: "Robert Sifa Onjiko",
-      title: "Co-Founder and CEO",
+      title: "Co-Founder and CEO (Board Member)",
       description: "Robert Sifa Onjiko is the Co-Founder and CEO of Somerville United FC, a community-focused nonprofit dedicated to expanding access to soccer in Somerville. Drawing on his experience as a coach, mentor, and organizer, Robert leads the club with a vision of opportunity, inclusion, and player development. He is committed to building a program that strengthens community pride, supports local youth, and creates pathways for growth both on and off the field.",
       image: headshotRSO
     },
     {
       name: "Alesandra Onjiko",
-      title: "Executive Director and Co-Founder",
+      title: "Executive Director and Co-Founder (Board Member)",
       description: "A Miami native, Alesandra Onjiko moved to Boston to pursue her Master's degree in Vocal Performance at the New England Conservatory. Her background in the performing arts shaped her belief in discipline, creativity, and the power of shared experiences — values she later found reflected in soccer. During her studies, she met her husband, Robert, and together they co-founded Somerville United FC, blending their passions for music, sport, and community. As a Co-Founder and Executive Board Member, Alesandra is committed to fostering a welcoming environment where players can grow, connect, and express themselves — building a club that celebrates talent, unity, and the joy of the game.",
       image: headshotAO
     },
     {
       name: "Kelly Williamson",
-      title: "President",
+      title: "President (Board Member)",
       description: "Kelly Williamson serves as the President of the Board of Directors for Somerville United FC, providing strategic leadership and guiding the organization's mission to grow the game and support athletes at every level. A lifelong lover of the sport, Kelly has been passionate about soccer since childhood and continued playing at the collegiate level—experiences that shaped her dedication to expanding access, opportunity, and excellence within the game. Kelly is committed to fostering an inclusive, competitive, and community-centered environment that empowers players, coaches, and supporters alike. Driven by her belief in the power of sport to build confidence, community, and leadership, she brings both professional expertise and on-field experience to every decision.",
       image: headshotKW
     },
     {
       name: "Judd Galloway",
-      title: "Secretary and General Manager",
+      title: "Secretary and General Manager (Board Member)",
       description: "Judd serves as Secretary of Somerville United FC and is an engineer who has spent years coaching within the Somerville youth soccer system. A Somerville resident and lifelong supporter of the local game, Judd continues to coach while staying closely connected to the community and its players. Through Somerville United FC, Judd is focused on helping build a lasting, community-driven club that provides clear development pathways for future generations of players, with the long-term goal of creating opportunities that extend all the way to the professional level.",
       image: headshotJG
     },
     {
       name: "Eyerusalem T. Alemu",
-      title: "Treasurer",
+      title: "Treasurer (Board Member)",
       description: "Eyerusalem is an aspiring public health researcher born and raised in Addis Ababa, Ethiopia, whose love for football began with fond memories of weekends spent watching the Premier League with family. In high school, Eyerusalem discovered the joy of playing the game, forming lasting friendships on the field that showed the game's unique power to bring people together. After completing undergraduate studies, Eyerusalem moved to Boston and quickly found a welcoming football community that became central to life in a new city — a space where meaningful connections were made and a true sense of belonging was found. Inspired by the friendships and sense of belonging found in the game, Eyerusalem is excited to extend that experience to others through Somerville United FC. As a Board Member, Eyerusalem is dedicated to building a community where players can connect, grow, and find the same joy and camaraderie that football has brought to so many lives. Eyerusalem's background in community health and wellbeing fuels a commitment to creating equitable access to the beautiful game for all who are interested, regardless of background or socioeconomic status.",
       image: headshotEA
     },
     {
       name: "John Massaquoi",
-      title: "Assistant Secretary",
+      title: "Assistant Secretary (Board Member)",
       description: "John Massaquoi, born in Sierra Leone, West Africa, has always lived a life split between the pitch and the screen. John's passion for soccer began almost as soon as he could walk, dedicating childhood and teenage years to competitive play, developing a deep understanding of team dynamics, strategy, and relentless commitment.While excelling on the field, he cultivated a parallel set of creative skills as an accomplished graphic designer and photographer, using a keen eye for composition and detail to capture moments both on and off the field and to craft compelling visual stories. This combination of athletic discipline and artistic sensibility defines his unique perspective. John see a fantastic opportunity to be a part of the Somerville United FC Board members, as it allows the combination of lifelong knowledge and love for the sport with organizational skills, supporting the team operations from the inside, while contributing as a vital part of the team's success in this new capacity.",
       image: headshotJM
+    },
+    { 
+      name: "Jakiyah Jones-Robinson",
+      title: "Accountant & Board Member (Board Member)",
+      description: "Jakiyah brings a a degree in Marketing and Accounting, and loves combining creativity with numbers in her work. Outside of her career, she enjoys spending time with family and coaching soccer and track, helping young athletes grow and reach their potential.",
+      image: headshotJA
     },
     {
       name: "Cassandra Joyce",
@@ -105,12 +111,6 @@
       title: "Sales Lead",
       description: "Jonah Giaquinto is Massachusetts born and raised. he played soccer his whole life and even played at Dilboy stadium growing up for high school soccer. Currently working in finance and sales performance, Jonah is passionate about creating grassroots clubs in the US and expanding accessibility of the beautiful game.",
       image: headshotJG2
-    },
-    { 
-      name: "Jakiyah Jones-Robinson",
-      title: "Accountant",
-      description: "Jakiyah brings a a degree in Marketing and Accounting, and loves combining creativity with numbers in her work. Outside of her career, she enjoys spending time with family and coaching soccer and track, helping young athletes grow and reach their potential.",
-      image: headshotJA
     },
     {
       name: "Samuel Zhou",
