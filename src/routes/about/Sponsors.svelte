@@ -1,21 +1,18 @@
 <script>
   import cafeCitySlicker from "@assets/sponsors/cafe-city-slicker.jpeg";
   import massSoccer from "@assets/sponsors/mass-soccer.jpeg";
-  import newEnglandCombineFC from "@assets/sponsors/new-england-combine-fc.jpg";
   import newEnglandPremierSportsplex from "@assets/sponsors/new-england-premier-sportsplex.jpg";
   import somervilleRec from "@assets/sponsors/somerville-rec.jpg";
   import somervilleYouthSoccer from "@assets/sponsors/somerville-youth-soccer.png";
   import theGoalFactory from "@assets/sponsors/the-goal-factory.png";
   import winterHillBrewingCompany from "@assets/sponsors/winter-hill-brewing-company.png";
   import jTouchline from "@assets/sponsors/j-touchline.jpg";
-  import mulligans from "@assets/sponsors/mulligans.png";
   import ardsley from "@assets/sponsors/ardsley.png";
   import somervilleLandTrust from "@assets/sponsors/somerville-land-trust.png";
   import legUpSoccer from "@assets/sponsors/leg-up-soccer.jpeg";
   import soccerWithoutBorders from "@assets/sponsors/soccer-without-borders.png";
   import extendedFamilyProductions from "@assets/sponsors/extended-family-productions.jpeg";
   import jMassStudios from "@assets/sponsors/j-mass-studios.jpeg";
-  import newLeafEspresso from "@assets/sponsors/new-leaf-espresso.png";
   import onjinkoOriginals from "@assets/sponsors/onjiko-originals.jpg";
   import mileMintMoving from "@assets/sponsors/mile-mint-moving.jpg";
 </script>
@@ -53,16 +50,9 @@
     <a href="https://www.mass-soccer.org" target="_blank" class="sponsor-logo">
       <img src={massSoccer} alt="Mass Soccer" />
     </a>
-    <a href="https://www.instagram.com/newenglandcombinefc/" target="_blank" class="sponsor-logo">
-      <img src={newEnglandCombineFC} alt="New England Combine FC" />
-    </a>
     <a href="https://www.instagram.com/thetouchlinestudio/" target="_blank" class="sponsor-logo">
       <img src={jTouchline} alt="Touchline Studio" />
     </a>
-    <a href="https://www.newleafespresso.com/" target="_blank" class="sponsor-logo">
-      <img src={newLeafEspresso} alt="New Leaf Espresso" />
-    </a>
-    <img src={mulligans} alt="Mulligans" />
     <a href="http://ardsley.org" target="_blank" class="sponsor-logo">
       <img src={ardsley} alt="Ardsley" />
     </a>
