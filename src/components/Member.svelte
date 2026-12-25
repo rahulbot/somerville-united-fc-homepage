@@ -1,5 +1,5 @@
 <script>
-  let { name, title, description, image = null } = $props();
+  let { name, title, description, image = null, url = null } = $props();
 </script>
 
 <div class="member-card">
@@ -15,6 +15,9 @@
   <div class="member-info">
     <h3 class="member-name">{name}</h3>
     <p class="member-title">{title}</p>
+    {#if url}
+      <p class="member-url"><a href="http://{url}" target="_blank" rel="noopener noreferrer">{url}</a></p>
+    {/if}
     <div class="member-description">
       <p>{description}</p>
     </div>
@@ -84,7 +87,13 @@
     color: var(--primary-color);
     text-transform: uppercase;
     letter-spacing: 0.05em;
-    margin-bottom: 1rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .member-url {
+    font-size: var(--font-size-sm);
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
   }
 
   .member-description {

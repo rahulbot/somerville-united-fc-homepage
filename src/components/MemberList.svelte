@@ -10,6 +10,7 @@
         title={person.title}
         description={person.description}
         image={person.image}
+        url={person.url}
     />
   {/each}
 </div>

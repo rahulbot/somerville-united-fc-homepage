@@ -24,7 +24,8 @@
   import headshotRB from "@assets/staff/rahul-bhargava.jpg";
   import headshotPMC from "@assets/staff/phoebe-martell-crawford.jpg";
   import headshotCN from "@assets/staff/courtney-nunheimer.jpg";
-  import headshotJA from "@assets/staff/jakiyah.jpg"
+  import headshotJA from "@assets/staff/jakiyah.jpg";
+  import headshotOP from "@assets/staff/olivia-papakyrikos.jpg";
 
   const people = [
     {
@@ -122,7 +123,7 @@
       title: "Community Liaison & Operations Advisor",
       description: "Patrick is a five-year resident of Somerville and avid sports fan. Bringing experience from the Harwich Mariners of the Cape Cod Baseball League, Patrick understands the importance of connection between teams and the communities they represent. As community liaison, he uses his experience in outreach, communication and community building to create lasting and meaningful relationships between our club and Somerville as a whole.",
       image: headshotPM
-    }, 
+    },
     {
       name: "Courtney Nunheimer",
       title: "Player Recruitment",
@@ -134,6 +135,13 @@
       title: "Player Development",
       description: "Phoebe is from Vermont, where she worked as an assistant coach for Middlebury College’s Womens soccer program. She's coached at the youth, high school, and college levels. Soccer creates connection and builds community, and Phoebe is eager to be part of growing the game.",
       image: headshotPMC
+    },
+    {
+      name: "Olivia Papakyrikos",
+      url: "www.oliviapapakyrikos.com",
+      title: "Certified Mental Performance Consultant",
+      description: "Olivia Papakyrikos, M.Ed., LMHC, LPC, CMPC, is a licensed therapist and Certified Mental Performance Consultant based in Boston, MA, with a decade of experience supporting athletes, high achievers, leaders, and executives. She specializes in sport and performance psychology, mental skills training, leadership development, athlete mental health, and eating disorders and disordered eating in athletes. She is also listed in the U.S. Olympic & Paralympic Committee (USOPC) Mental Health & Mental Performance Directory. Through her private practice, Papakyrikos Therapy & Performance, she provides mental health therapy and sport psychology services to help individuals navigate performance pressure, strengthen confidence, sharpen focus, manage stress and anxiety, and build resilience. Her integrative approach bridges mental health and performance, helping athletes and high achievers thrive in sport, work, and life without sacrificing their well-being.",
+      image: headshotOP
     },
     {
       name: "Ty Wilhelmsen",
